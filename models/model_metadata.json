@@ -1,0 +1,34 @@
+{
+    "model": "RandomForestRegressor",
+    "best_params": {
+        "bootstrap": "False",
+        "max_depth": "20",
+        "max_features": "0.5",
+        "min_samples_leaf": "1",
+        "min_samples_split": "12",
+        "n_estimators": "360"
+    },
+    "test_r2": 0.9755,
+    "test_mae": 0.1483,
+    "test_rmse": 0.2556,
+    "n_features": 14,
+    "features": [
+        "Apps_Used_Daily",
+        "Checks_Per_Usage_Hour",
+        "Daily_Usage_Hours",
+        "Lifestyle_Score",
+        "Mental_Health_Index",
+        "Phone_Checks_Per_Day",
+        "Productive_Usage_Ratio",
+        "Sleep_Hours",
+        "Social_Interactions",
+        "Social_Media_Ratio",
+        "Time_on_Gaming",
+        "Time_on_Social_Media",
+        "Total_Entertainment_Hours",
+        "Weekend_Weekday_Ratio"
+    ],
+    "trained_on": "2026-07-29 13:55:41",
+    "train_samples": 4774,
+    "test_samples": 1194
+}

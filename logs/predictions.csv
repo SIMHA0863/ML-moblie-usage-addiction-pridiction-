@@ -1,0 +1,2 @@
+Age,Daily_Usage_Hours,Sleep_Hours,Intellectual_Performance,Social_Interactions,Exercise_Hours,Anxiety_Level,Depression_Level,Self_Esteem,Screen_Time_Before_Bed,Phone_Checks_Per_Day,Apps_Used_Daily,Time_on_Social_Media,Time_on_Gaming,Time_on_Education,Family_Communication,Weekend_Usage_Hours,Gender,Phone_Usage_Purpose,prediction_score,prediction_label,timestamp
+22,5.0,7.0,70,5,0.5,5,4,6,1.5,80,12,2.0,1.0,0.5,2,6.0,Female,Browsing,8.44,Severe,2026-07-29 16:25:54
